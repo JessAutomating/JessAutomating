@@ -12,9 +12,9 @@
 
 **Enterprise IT Engineer | AI Solutions & Enablement | Agentic Systems**
 
-I come from enterprise IT, where the job is keeping real operations running. Day to day I support a five-star resort operation around the clock: more than 600 users, and 1,000-plus devices. That means identity and access in Active Directory and Entra ID, device enrollment in Intune, patching in ManageEngine, and the Aruba and Ruckus network underneath it all.
+I work in enterprise IT, and I like leaving an operation easier to run than I found it. At Four Seasons, that's meant making Windows provisioning repeatable with PowerShell and Intune, moving patching and restarts onto a managed schedule, and adding checks to account offboarding so the team can verify access was removed.
 
-That work taught me where operations really break. So I design, test, and support the AI agents, automations, and software that take the repetitive work off a team, and I operate them after they ship. I own the design, the decisions, the tests, and the outcome.
+I build automation and AI the same way. I start with a process that's costing people time, connect the systems they already use, and test the result against real examples. I own the design, the decisions, and the checks, I direct coding agents to implement, and I stay with it after it goes live. The repositories below are my own and open, so you can see how I work.
 
 [Portfolio](https://jessejolly.com) | [LinkedIn](https://linkedin.com/in/jessegjolly)
 
@@ -22,19 +22,19 @@ That work taught me where operations really break. So I design, test, and suppor
 
 ## How I build
 
-**[Agentic Harness](https://github.com/JessAutomating/agentic-harness)** is the open-source operating method I wrap around coding agents to ship and operate production software. It keeps context durable, decisions explicit, delegation disciplined, and every change grounded in builds, tests, evaluations, browser checks, and review evidence, not the model alone.
+**[Agentic Harness](https://github.com/JessAutomating/agentic-harness)** is the open-source operating method I wrap around coding agents to ship and operate production software. It keeps context durable, decisions explicit, delegation disciplined, and every change grounded in builds, tests, evaluations, browser checks, and review evidence, not the model alone. It installs as a Claude Code plugin.
 
 ## Open source
 
-- **[Local Transcriber](https://github.com/JessAutomating/local-transcriber)** - Any-length transcription on your own machine. No cloud, no file-size cap, no paywall. Ships as a Dockerized FastAPI service with CPU and GPU images that also scales on Kubernetes, with workers that autoscale from zero on queue depth.
-- **[Self-Hosted n8n on Kubernetes](https://github.com/JessAutomating/n8n-selfhost-k8s)** - Run n8n on your own machines instead of renting it. Docker Compose on one host, or Kubernetes in queue mode with autoscaling workers backed by Redis and Postgres, plus a local-AI support triage workflow where no data leaves the box.
-- **[Lead Engine on Kubernetes](https://github.com/JessAutomating/lead-engine-k8s)** - A scheduled scrape, enrich, score, write, and notify pipeline packaged for Docker and Kubernetes, with a safe zero-spend dry run.
+- **[Local Transcriber](https://github.com/JessAutomating/local-transcriber)** - A complete tool you can run on your own machine: FastAPI with faster-whisper, local summaries through Ollama, and six export formats. Ships as CPU and GPU Docker images with a Helm chart that scales workers from zero on queue depth, and its tests run in CI on every push to main.
+- **[Self-Hosted n8n on Kubernetes](https://github.com/JessAutomating/n8n-selfhost-k8s)** - The workflow engine I use day to day, on infrastructure I control. Docker Compose on one host, or Kubernetes in queue mode with autoscaling workers backed by Redis and Postgres, plus a local-AI support triage workflow where no data leaves the box.
+- **[Lead Engine on Kubernetes](https://github.com/JessAutomating/lead-engine-k8s)** - A scheduled scrape, enrich, score, write, and notify pipeline packaged as Kubernetes CronJobs, with hardened containers and a zero-spend dry run that its test covers.
 
-## Systems in production
+## Systems I've built
 
 - **A medical practice's back office** - Bank sync, receipt capture, daily briefings, and automated monthly reports.
 - **A coaching growth stack** - An AI email assistant, a booking agent, and a content engine that turns one upload into many channels.
-- **A client-memory system for coaches** - Scattered notes become organized client timelines, with AI that cites its sources and never invents.
+- **A client-memory system for coaches** - Scattered notes become organized client timelines, with AI that cites its source material and routes anything uncertain to a person for review.
 - **A self-running operations mesh** - Self-hosted n8n with local models: email triage, a billing sentinel, and a support draft assistant that never auto-sends.
 - **A safety-gated model evaluation** - A repeatable GO or NO-GO evaluation for choosing a local model, with blind judging and a pre-registered safety auto-reject.
 
@@ -52,7 +52,7 @@ A home lab on VirtualBox where I build and test network services before I touch 
 **Network and infrastructure:** Aruba switching, Ruckus wireless, Docker, Kubernetes (basic), Cloudflare, GitHub Actions  
 **AI and agents:** Claude, local LLMs, RAG, Model Context Protocol, multi-agent orchestration, evaluation harnesses  
 **Automation and integration:** n8n, Power Automate, REST APIs, webhooks, OAuth 2.0, Microsoft 365, Google Workspace  
-**Software:** Python, TypeScript, Rust, PowerShell, SQL, Next.js, React, FastAPI
+**Languages and stacks (agent-first):** Python, TypeScript, Rust, PowerShell, SQL, Next.js, React, FastAPI
 
 ---
 
