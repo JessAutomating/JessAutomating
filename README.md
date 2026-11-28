@@ -12,9 +12,11 @@
 
 **Enterprise IT Engineer | AI Solutions & Enablement | Agentic Systems**
 
-I work in enterprise IT, and I like leaving an operation easier to run than I found it. At Four Seasons, that's meant making Windows provisioning repeatable with PowerShell and Intune, moving patching and restarts onto a managed schedule, and adding checks to account offboarding so the team can verify access was removed.
+I turn complex systems into stable, secure, and auditable environments, and I bring AI and agentic automation in as a force multiplier.
 
-I build automation and AI the same way. I start with a process that's costing people time, connect the systems they already use, and test the result against real examples. I own the design, the decisions, and the checks, I direct coding agents to implement, and I stay with it after it goes live. The repositories below are my own and open, so you can see how I work.
+I work in enterprise IT, and I like leaving an operation easier to run than I found it. I look for the work that depends on someone remembering, the setup done by hand every time, and the changes nobody can verify, and I change the process behind them: patching on a managed schedule, device setup made repeatable with PowerShell and Intune, and access changes the team can confirm. When something breaks, I dig until I find the real cause and stay with it until people can get back to work.
+
+Automation and AI are how I scale that. I own the design, the decisions, and the checks, and I direct coding agents to implement under my review. The repositories below are my own and open, so you can see how I work.
 
 [Portfolio](https://jessejolly.com) | [LinkedIn](https://linkedin.com/in/jessegjolly)
 
@@ -30,15 +32,9 @@ I build automation and AI the same way. I start with a process that's costing pe
 - **[Self-Hosted n8n on Kubernetes](https://github.com/JessAutomating/n8n-selfhost-k8s)** - The workflow engine I use day to day, on infrastructure I control. Docker Compose on one host, or Kubernetes in queue mode with autoscaling workers backed by Redis and Postgres, plus a local-AI support triage workflow where no data leaves the box.
 - **[Lead Engine on Kubernetes](https://github.com/JessAutomating/lead-engine-k8s)** - A scheduled scrape, enrich, score, write, and notify pipeline packaged as Kubernetes CronJobs, with hardened containers and a zero-spend dry run that its test covers.
 
-## Systems I've built
+## More of my work
 
-- **A medical practice's back office** - Bank sync, receipt capture, daily briefings, and automated monthly reports.
-- **A coaching growth stack** - An AI email assistant, a booking agent, and a content engine that turns one upload into many channels.
-- **A client-memory system for coaches** - Scattered notes become organized client timelines, with AI that cites its source material and routes anything uncertain to a person for review.
-- **A self-running operations mesh** - Self-hosted n8n with local models: email triage, a billing sentinel, and a support draft assistant that never auto-sends.
-- **A safety-gated model evaluation** - A repeatable GO or NO-GO evaluation for choosing a local model, with blind judging and a pre-registered safety auto-reject.
-
-Client work stays anonymous and private source stays private. The repositories above are my own and open.
+Client systems, internal tools, and the rest of what I've built are on **[jessejolly.com](https://jessejolly.com#work)**, each described by what it does. Client work stays anonymous and private source stays private.
 
 ## Home lab
 
